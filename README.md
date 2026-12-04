@@ -1,16 +1,13 @@
-## Hi there 👋
+# Robert Pelloni — BOBSGAME
 
-<!--
-**robertpelloni/robertpelloni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent software engineer & systems architect in Michigan.
 
-Here are some ideas to get you started:
+Creator of **bob’s game**, a custom-engine 2D action RPG and puzzle game.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current work:
+- **TormentNexus / HyperNexus** — open-source AI control plane and MCP orchestration
+- **BASILISK III** — the configured creative workstation
+- **United Core / Core Console** — operations systems for owner-operated businesses
+- **FWBer** — open-source, privacy-first web app for meeting people
+
+🌐 https://robertpelloni.com/ · X: @bobsgame
